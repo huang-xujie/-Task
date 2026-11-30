@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh_CN">
+<head>
+    <style>
+        h1{
+            color: green;
+        }
+
+        #a1{
+            color: red;
+        }
+
+        .a2{
+            color: orange;
+        }
+        figure{
+            color:rgb(17, 23, 28)
+        }
+    </style>
+    <script>
+        var a = 10;
+        var b = 10;
+        var c = 30;
+        
+        var button1 = document.getElementById("button1")
+
+        function changeText(){
+            document.getElementById("a1").innerHTML = "ls";
+        }
+        function add(){
+            var sum = a+b+c;
+            document.getElementById("a1").innerHTML = "sum" + sum;
+        }
+
+</script>
+</head>
+<body>
+    <h1>hello world</h1>
+    <h2>你好，世界！</h2>
+    <h3 id="a1">这是一个还h3body</h3>
+    <h4 class="a2">韩文h4body</h4>
+    <h5 class="a2">Bonjour le monde!</h5>
+    <h6 class="a2">ls</h6>
+    <p> <?php echo "hello world";  ?> </p>
+    <br>
+    <p>这是一个段落，包含了一些文本文件，用于演示HTML的段落标签。</p>
+    
+    <figure>
+        <img src="cat.png" alt="示例图片" width="200">
+        <figcaption >2026的cat猫猫</figcaption>
+
+    </figure>
+    <img src="cat.png" alt="shilitupian" width="300" height="400">
+    <a href="https://www.baidu.com">
+        <p>点击我去百度</p>
+    </a>
+    <a href="https://bilibili.com">
+        <p>点击我去B站</p>
+    </a>
+
+
+    <form action="/submit" method="post">
+
+        <label for="name">姓名：</label>
+        <input type="text" id="name" name="name">
+        <br>
+        <label for="email">邮箱：</label>
+        <input type="email" id="email" name="email">
+        <br>
+        <input type="submit" value="提交">
+
+    </form>
+
+    <form action="/api/login" method="post">
+
+        <label>
+            name:
+            <input type="text" name="name" required>
+        </label>
+        <br>
+        <label>
+            password
+            <input type="password" name="password" required>
+        </label>
+        <br>
+        <button type="submit">登录</button>
+
+    </form>
+
+
+    <ul>
+        <li>列表项1</li>
+        <li>列表项2</li>
+        <li>列表项3</li>
+    </ul>
+    <article class="card">
+        <h2>选课</h2>
+        <p class="note">先选必选</p>
+    </article>
+    <div class="nav-row">
+        <a href="01-网页构成.html">上一课</a>
+        
+    </div>
+    <section class="card">
+        <pre></document></pre>
+    </section>
+
+</body>
+</html>
